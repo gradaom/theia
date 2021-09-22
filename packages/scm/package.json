@@ -38,7 +38,7 @@
     "src"
   ],
   "scripts": {
-    "build": "theiaext build",
+    "build": "node init && theiaext build",
     "clean": "theiaext clean",
     "compile": "theiaext compile",
     "docs": "theiaext docs",
