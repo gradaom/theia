@@ -59,11 +59,11 @@
   "scripts": {
     "lint": "theiaext lint",
     "clean": "theia clean",
-    "build": "theiaext compile && yarn bundle",
+    "build": "node init && theiaext compile && yarn bundle",
     "bundle": "theia build --mode development",
     "watch": "concurrently -n compile,bundle \"theiaext watch --preserveWatchOutput\" \"theia build --watch --mode development\"",
-    "start": "theia start --plugins=local-dir:../../plugins",
-    "start:debug": "yarn start --log-level=debug --remote-debugging-port=9222",
+    "start": "node init && theia start --plugins=local-dir:../../plugins",
+    "start:debug": "node init && yarn start --log-level=debug --remote-debugging-port=9222",
     "test": "electron-mocha --timeout 60000 \"./lib/test/**/*.espec.js\""
   },
   "devDependencies": {

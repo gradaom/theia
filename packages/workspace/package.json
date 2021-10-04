@@ -38,7 +38,7 @@
   ],
   "scripts": {
     "lint": "theiaext lint",
-    "build": "theiaext build",
+    "build": "node init && theiaext build",
     "watch": "theiaext watch",
     "clean": "theiaext clean",
     "test": "theiaext test"

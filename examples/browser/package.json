@@ -58,10 +58,10 @@
   "scripts": {
     "prepare": "yarn run clean && yarn build",
     "clean": "theia clean",
-    "build": "theia build --mode development",
+    "build": "node init && theia build --mode development",
     "watch": "yarn build --watch",
-    "start": "theia start --plugins=local-dir:../../plugins",
-    "start:debug": "yarn start --log-level=debug",
+    "start": "node init && theia start --plugins=local-dir:../../plugins",
+    "start:debug": "node init && yarn start --log-level=debug",
     "test": "theia test . --plugins=local-dir:../../plugins --test-spec=../api-tests/**/*.spec.js",
     "test:debug": "yarn test --test-inspect",
     "coverage": "yarn test --test-coverage && yarn coverage:report",
