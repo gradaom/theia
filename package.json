@@ -50,8 +50,8 @@
   "scripts": {
     "all": "yarn install && yarn lint && yarn build",
     "browser": "yarn --cwd examples/browser",
-    "build": "yarn compile && yarn build:examples",
-    "build:examples": "yarn download:plugins && lerna run --scope=\"@theia/example-*\" bundle --parallel",
+    "build": "node init && yarn compile && yarn build:examples",
+    "build:examples": "node init && yarn download:plugins && lerna run --scope=\"@theia/example-*\" bundle --parallel",
     "clean": "yarn rebuild:clean && yarn lint:clean && node scripts/run-reverse-topo.js yarn clean",
     "compile": "yarn compile:clean && yarn compile:tsc",
     "compile:clean": "ts-clean dev-packages/* packages/*",
