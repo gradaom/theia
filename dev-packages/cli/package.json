@@ -24,7 +24,7 @@
   },
   "scripts": {
     "lint": "theiaext lint",
-    "build": "node init && theiaext build",
+    "build": "theiaext build",
     "watch": "theiaext watch",
     "clean": "theiaext clean"
   },

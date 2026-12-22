@@ -159,7 +159,7 @@
     "src"
   ],
   "scripts": {
-    "build": "node init && theiaext build",
+    "build": "theiaext build",
     "clean": "theiaext clean",
     "compile": "theiaext compile",
     "generate-layout": "electron ./scripts/generate-layout",

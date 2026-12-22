@@ -21,7 +21,7 @@
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "scripts": {
-    "build": "node init && theiaext build",
+    "build": "theiaext build",
     "clean": "theiaext clean",
     "compile": "theiaext compile",
     "lint": "theiaext lint",
